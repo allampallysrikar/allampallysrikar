@@ -249,16 +249,12 @@ Control **lights, blinds, fan, AC & TV** from the browser over a real MQTT broke
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=allampallysrikar&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=00D4FF&text_color=c9d1d9" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=allampallysrikar&show_icons=true&hide=stars,issues&rank_icon=percentile&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=00D4FF&text_color=c9d1d9" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allampallysrikar&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=c9d1d9" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=allampallysrikar&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=00D4FF&currStreakLabel=6C63FF" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=allampallysrikar&bg_color=0D1117&color=6C63FF&line=00D4FF&point=FFFFFF&area=true&hide_border=true" />
 </p>
 
 <!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
