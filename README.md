@@ -27,7 +27,7 @@
 ```python
 class Srikar:
     role       = "Full-Stack Developer"
-    education  = "B.Tech, Computer Science & Engineering — Class of 2027"
+    education  = "B.Tech CSE — Class of 2027"
     location   = "Hyderabad, India"
 
     frontend   = ["Next.js", "React", "TypeScript", "Tailwind CSS"]
@@ -35,7 +35,7 @@ class Srikar:
     also_into  = ["Machine learning", "NLP", "IoT (ESP32 + MQTT)"]
 
     def currently(self):
-        return "Building websites for local businesses and automation tools"
+        return "Websites for local businesses + automation tools"
 
     def looking_for(self):
         return "Internships and full-stack developer roles"
@@ -171,7 +171,7 @@ Websites I designed and built for local businesses in **India, Dubai and the USA
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=allampallysrikar&show_icons=true&hide=stars,issues&rank_icon=percentile&count_private=true&include_all_commits=true&hide_border=true&bg_color=0F172A&title_color=14B8A6&icon_color=F59E0B&text_color=CBD5E1" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=allampallysrikar&show_icons=true&hide=stars,issues&rank_icon=percentile&count_private=true&hide_border=true&bg_color=0F172A&title_color=14B8A6&icon_color=F59E0B&text_color=CBD5E1" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allampallysrikar&layout=compact&langs_count=8&hide_border=true&bg_color=0F172A&title_color=14B8A6&text_color=CBD5E1" />
 </p>
 
