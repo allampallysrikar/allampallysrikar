@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/allampallysrikar">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=6C63FF&center=true&vCenter=true&width=640&lines=Next.js+%E2%80%A2+Python+%E2%80%A2+TypeScript+%E2%80%A2+FastAPI;I+ship+websites+for+real+businesses+%F0%9F%8F%AA;I+build+AI+agents+%26+automation+bots+%F0%9F%A4%96;ML+%E2%80%A2+NLP+%E2%80%A2+Computer+Vision+%E2%80%A2+IoT;Open+to+remote+roles+%26+freelance+work+%F0%9F%8C%8D" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=6C63FF&center=true&vCenter=true&width=640&lines=Next.js+%E2%80%A2+Python+%E2%80%A2+TypeScript+%E2%80%A2+FastAPI;I+build+websites+for+local+businesses+%F0%9F%8F%AA;I+build+AI+agents+%26+automation+bots+%F0%9F%A4%96;ML+%E2%80%A2+NLP+%E2%80%A2+Computer+Vision+%E2%80%A2+IoT;Open+to+remote+roles+%26+freelance+work+%F0%9F%8C%8D" alt="Typing intro" />
   </a>
 </p>
 
@@ -45,7 +45,7 @@ const srikar = {
 
 **⚡ What I do**
 
-- 🏪 Build **production websites** for clinics, restaurants, salons, gyms & stores
+- 🏪 Build **websites** for clinics, restaurants, salons, gyms & stores
 - 🤖 Create **AI agents** that automate job search, lead generation & outreach
 - 🧠 Train and deploy **ML / NLP models** with live demos
 - 📡 Connect **IoT hardware** to the web in real time
@@ -157,9 +157,9 @@ Control **lights, blinds, fan, AC & TV** from the browser over a real MQTT broke
 <br/>
 
 <!-- ═══════════════════════════ CLIENT WORK ═══════════════════════════ -->
-## 🏪 Client Work — Websites for Real Businesses
+## 🏪 Websites for Local Businesses (built and pitched)
 
-> Production websites built for local businesses in **India 🇮🇳, Dubai 🇦🇪 and the USA 🇺🇸**. Source code is private to protect clients.
+> Websites I designed and built for local businesses in **India 🇮🇳, Dubai 🇦🇪 and the USA 🇺🇸**, then pitched to the owners.
 
 <table>
 <tr>
@@ -230,7 +230,6 @@ Control **lights, blinds, fan, AC & TV** from the browser over a real MQTT broke
 |:-:|------|--------------|-----------|
 | 🔎 | **Lead Scraper** | Finds local businesses on Google Maps that have **no website**, scores them by rating × reviews and exports a colour-coded leads sheet for outreach | Python · Playwright |
 | ⚒️ | **JobForge** | End-to-end AI job-hunting agent: search → fit score → tailored CV → tracking | Python · Gemini |
-| 💬 | **Class Attendance Bot** | Watches a WhatsApp class group and joins online classes automatically | Python · Browser automation |
 
 <br/>
 
