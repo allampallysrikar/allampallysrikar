@@ -27,10 +27,6 @@
 <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
 
-<table>
-<tr>
-<td width="58%" valign="top">
-
 ```ts
 const srikar = {
   role:      "AI-Native Full-Stack Developer",
@@ -47,9 +43,6 @@ const srikar = {
 };
 ```
 
-</td>
-<td width="42%" valign="top">
-
 **⚡ What I do**
 
 - 🏪 Build **production websites** for clinics, restaurants, salons, gyms & stores
@@ -57,10 +50,6 @@ const srikar = {
 - 🧠 Train and deploy **ML / NLP models** with live demos
 - 📡 Connect **IoT hardware** to the web in real time
 - 🚀 Take ideas from **zero to deployed** — design, code, launch
-
-</td>
-</tr>
-</table>
 
 <br/>
 
