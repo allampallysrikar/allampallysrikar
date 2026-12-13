@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:6C63FF,100:00D4FF&height=230&section=header&text=Srikar%20Allampally&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=AI-Native%20Full-Stack%20Developer%20%E2%80%A2%20I%20build%20anything.%20AI%20handles%20the%20rest.&descSize=17&descAlignY=58&animation=fadeIn" alt="Srikar Allampally" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:6C63FF,100:00D4FF&height=230&section=header&text=Srikar%20Allampally&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20I%20turn%20ideas%20into%20products%20people%20actually%20use&descSize=17&descAlignY=58&animation=fadeIn" alt="Srikar Allampally" />
 </p>
 
 <p align="center">
@@ -38,8 +38,8 @@ const srikar = {
     ai_ml:    ["TensorFlow", "HuggingFace", "Gemini", "Claude"],
     hardware: ["ESP32", "Arduino", "MQTT"],
   },
-  superpower: "Orchestrating AI tools to ship real products fast",
-  motto:      "I build anything. AI handles the rest.",
+  superpower: "Going from idea to live product — fast",
+  motto:      "Turning ideas into products people actually use.",
 };
 ```
 
