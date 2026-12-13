@@ -185,7 +185,7 @@ Control **lights, blinds, fan, AC & TV** from the browser over a real MQTT broke
 <tr>
 <td align="center">
 <h3>💄</h3>
-<b>Divya's Elegance</b><br/>
+<b>Aurora Beauty Lounge</b><br/>
 <sub>Beauty salon, spa & bridal makeup</sub><br/><br/>
 <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 </td>
